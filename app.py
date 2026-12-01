@@ -11,7 +11,7 @@ from main import run_pipeline
 from read_po import purchase_orders
 
 PROJECT = Path(__file__).resolve().parent
-SAMPLES = PROJECT / "samples"
+SAMPLES = PROJECT / "samples" if (PROJECT / "samples").exists() else PROJECT
 
 STAGES = [
     "Extract PDF text",
