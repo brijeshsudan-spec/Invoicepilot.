@@ -1,0 +1,7 @@
+
+po_number,vendor_name,item,quantity,unit_price,total_amount
+PO-1001,ABC Technologies,Laptop,5,50000,250000
+PO-1002,XYZ Supplies,Keyboard,10,800,8000
+PO-1003,ABC Technologies,Mouse,20,500,10000
+PO-1004,Global Traders,Monitor,4,12000,48000
+PO-1005,XYZ Supplies,USB Cable,50,150,7500

@@ -1,0 +1,10 @@
+streamlit
+pandas
+pydantic
+langgraph
+pymupdf
+ollama
+reportlab
+pytesseract
+pillow
+requests

@@ -1,0 +1,42 @@
+[
+    {
+        "po_number": "PO-1001",
+        "vendor_name": "ABC Technologies",
+        "item": "Laptop",
+        "quantity": 5,
+        "unit_price": 50000,
+        "total_amount": 250000
+    },
+    {
+        "po_number": "PO-1002",
+        "vendor_name": "XYZ Supplies",
+        "item": "Keyboard",
+        "quantity": 10,
+        "unit_price": 800,
+        "total_amount": 8000
+    },
+    {
+        "po_number": "PO-1003",
+        "vendor_name": "ABC Technologies",
+        "item": "Mouse",
+        "quantity": 20,
+        "unit_price": 500,
+        "total_amount": 10000
+    },
+    {
+        "po_number": "PO-1004",
+        "vendor_name": "Global Traders",
+        "item": "Monitor",
+        "quantity": 4,
+        "unit_price": 12000,
+        "total_amount": 48000
+    },
+    {
+        "po_number": "PO-1005",
+        "vendor_name": "XYZ Supplies",
+        "item": "USB Cable",
+        "quantity": 50,
+        "unit_price": 150,
+        "total_amount": 7500
+    }
+]
